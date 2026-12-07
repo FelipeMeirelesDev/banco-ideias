@@ -1,0 +1,6 @@
+# Senha do banco e chave secreta: cada máquina tem a sua
+config.local.php
+
+# Arquivos locais (não fazem parte do sistema)
+.claude/
+ROTEIRO_APRESENTACAO.md
